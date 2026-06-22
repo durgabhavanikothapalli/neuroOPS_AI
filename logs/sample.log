@@ -1,0 +1,5 @@
+2025-06-01 INFO Deployment started
+2025-06-01 ERROR Jenkins build failed
+2025-06-01 WARNING High memory usage
+2025-06-01 FAILED Kubernetes pod restart
+2025-06-01 ERROR Docker container crashed
